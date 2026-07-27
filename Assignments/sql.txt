@@ -74,6 +74,8 @@ mysql> SELECT
 mysql>
 
 
+
+
 -- Create Database
 CREATE DATABASE college_db;
 
@@ -116,8 +118,6 @@ VALUES
 -- Display Data
 SELECT * FROM STUDENT;
 
-
-
 ********************************OUTPUT**************************************
 mysql> -- Display Data
 mysql> SELECT * FROM STUDENT;
@@ -136,6 +136,8 @@ mysql> SELECT * FROM STUDENT;
 |       110 | Anjali |   20 | Female | EEE        |        4 | Chennai    |    95 |
 +-----------+--------+------+--------+------------+----------+------------+-------+
 10 rows in set (0.00 sec)
+
+
 
 
 mysql> USE company_db;
@@ -184,7 +186,7 @@ mysql> (5,'Mini Project',108,'Pending')
     -> (5,'Mini Project',107,'Pending');
 ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '5,'Mini Project',108,'Pending')
 INSERT INTO tasks VALUES
-(1,'SQL Assignment',101' at line 1
+(1,'SQL Assignment',101') at line 1
 mysql> SELECT * FROM tasks;
 Empty set (0.00 sec)
 
